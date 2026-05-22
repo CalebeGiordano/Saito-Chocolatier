@@ -1,0 +1,14 @@
+SAITOCHOCOLATIER — Brownies & Bonbons
+Live Server (VS Code)
+========================================
+
+1. Extensão: Live Server
+2. Botão direito em: live/index.html
+3. "Open with Live Server"
+
+Tudo do site está nesta pasta (live/):
+  index.html, css/, js/, images/, fonts/, videos/
+
+WhatsApp: edite BRAND.whatsapp em js/data.js
+Logo: images/saito-logo.png e images/saito-logo-seal.jpeg
+Cupom de teste: SAITO10

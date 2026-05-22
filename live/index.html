@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SaitoChocolatier — brownies artesanais e bonbons finos. Chocolatier com entrega express."
+    />
+    <title>SaitoChocolatier | Brownies & Bonbons</title>
+    <link rel="icon" href="images/saito-logo-seal.jpeg" type="image/jpeg" />
+    <link rel="apple-touch-icon" href="images/saito-logo-seal.jpeg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/extras.css" />
+  </head>
+  <body>
+    <div id="preloader">
+      <div class="loader-logo">
+        <img src="images/saito-logo.png" alt="SaitoChocolatier" width="300" height="80" />
+      </div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+
+    <div id="scroll-progress"></div>
+
+    <header id="main-nav">
+      <a href="#inicio" class="nav-brand" aria-label="SaitoChocolatier — início">
+        <span class="brand-logo-wrap">
+          <img src="images/saito-logo.png" alt="SaitoChocolatier" class="brand-logo" width="200" height="56" />
+        </span>
+      </a>
+      <nav id="nav-links">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#catalogo" class="nav-link">Cardápio</a>
+        <a href="#processo" class="nav-link">Atelier</a>
+        <a href="#combos" class="nav-link">Coffrets</a>
+        <a href="#depoimentos" class="nav-link">Clientes</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn-nav" data-scroll="#combos">Coffrets</button>
+        <button type="button" class="btn-cart" id="btn-cart" aria-label="Carrinho">
+          🛒 <span id="cart-count" hidden>0</span>
+        </button>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="smooth-content">
+      <section id="inicio" class="hero-wrap">
+        <div class="hero-container hero-has-video">
+          <video
+            class="hero-bg-video"
+            src="videos/hero-saito.mp4"
+            autoplay
+            muted
+            playsinline
+            loop
+          ></video>
+          <div class="hero-overlay" aria-hidden="true"></div>
+
+          <div class="hero-content">
+            <img
+              src="images/saito-logo-seal.jpeg"
+              alt=""
+              class="hero-brand-seal"
+              width="120"
+              height="120"
+              aria-hidden="true"
+            />
+            <div class="hero-badges">
+              <span class="hero-badge">Brownies & Bonbons</span>
+              <span class="hero-badge">★ 4.9</span>
+              <span class="hero-badge">Entrega ~38 min</span>
+            </div>
+            <div class="hero-title-wrap">
+              <h1 class="hero-title">Chocolatier Saito</h1>
+            </div>
+            <div class="hero-text-scroll">
+              <div class="hero-subtitle">
+                <h1>Brownies & Bonbons</h1>
+              </div>
+            </div>
+            <h2>
+              Brownies de autor e bonbons finos, feitos no atelier com chocolate
+              de origem e entrega cuidadosa até você.
+            </h2>
+            <div class="hero-cta-row">
+              <button type="button" class="hero-button" data-scroll="#catalogo">Ver cardápio</button>
+              <button type="button" class="btn-outline hero-outline" data-scroll="#combos">Coffrets</button>
+            </div>
+          </div>
+          <div class="scroll-hint" aria-hidden="true">
+            <span>Role</span>
+            <span class="arrow">↓</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee-section" aria-hidden="true">
+        <div class="marquee-track" id="marquee-track"></div>
+      </div>
+
+      <section id="historia" class="message-content">
+        <div class="container">
+          <div class="msg-wrapper">
+            <h1 class="first-message">Brownies que abraçam</h1>
+            <div class="msg-text-scroll">
+              <div class="inner"><h2>Bonbons</h2></div>
+            </div>
+            <h1 class="second-message">que encantam na Saito</h1>
+          </div>
+          <p class="message-paragraph">
+            A SaitoChocolatier une duas paixões: o brownie intenso e o bonbon
+            refinado. Mesmo atelier, mesmo cuidado, mesma entrega premium.
+          </p>
+        </div>
+      </section>
+
+      <section id="numeros" class="stats-section">
+        <div class="stats-grid" id="stats-grid"></div>
+      </section>
+
+      <section id="catalogo" class="flavor-section">
+        <div class="flavor-layout">
+          <div class="flavor-sidebar">
+            <div class="general-title col-center flavor-headings">
+              <div class="first-text-split"><h1>Nosso</h1></div>
+              <div class="flavor-text-scroll">
+                <div class="inner"><h2>cardápio</h2></div>
+              </div>
+              <div class="second-text-split"><h1>Saito</h1></div>
+            </div>
+            <div class="catalog-tabs" id="catalog-tabs">
+              <button type="button" class="catalog-tab active" data-filter="all">Todos</button>
+              <button type="button" class="catalog-tab" data-filter="brownie">Brownies</button>
+              <button type="button" class="catalog-tab" data-filter="bonbon">Bonbons</button>
+            </div>
+            <div id="flavor-panel" class="flavor-panel"></div>
+            <div id="flavor-dots" class="flavor-dots"></div>
+          </div>
+          <div class="slider-wrapper" id="flavor-slider">
+            <div class="flavors" id="flavors-track"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="processo" class="process-section">
+        <div class="section-header">
+          <span class="eyebrow">Atelier Saito</span>
+          <h2 class="section-title">Como preparamos</h2>
+          <p class="section-sub">Do cacau ao brownie e ao bonbon — o mesmo rigor em cada etapa.</p>
+        </div>
+        <div class="process-steps" id="process-steps"></div>
+      </section>
+
+      <section id="qualidade" class="quality-section">
+        <div class="quality-inner">
+          <div class="general-title">
+            <h1 class="quality-title">Feito na</h1>
+            <div class="quality-highlight"><h2>Saito</h2></div>
+          </div>
+          <p class="quality-desc">
+            Chocolate de origem, produção artesanal e embalagem pensada para
+            brownies quentinhos e bonbons impecáveis.
+          </p>
+          <div class="list-wrapper quality-list" id="nutrients-list"></div>
+        </div>
+      </section>
+
+      <section id="combos" class="combos-section">
+        <div class="section-header light">
+          <span class="eyebrow">Para presentear</span>
+          <h2 class="section-title">Coffrets Saito</h2>
+          <p class="section-sub">Combine brownies e bonbons na mesma caixa.</p>
+        </div>
+        <div class="combos-grid" id="combos-grid"></div>
+      </section>
+
+      <section id="beneficios" class="benefit-section">
+        <div class="container">
+          <p>Por que a SaitoChocolatier</p>
+          <div class="benefit-titles">
+            <div class="general-title clip-title first-title">
+              <div class="inner" style="background: #c88e64">
+                <h2 style="color: #faeade">Entrega express</h2>
+              </div>
+            </div>
+            <div class="general-title clip-title second-title">
+              <div class="inner" style="background: #faeade">
+                <h2 style="color: #222123">Brownie + Bonbon</h2>
+              </div>
+            </div>
+            <div class="general-title clip-title third-title">
+              <div class="inner" style="background: #7f3b2d">
+                <h2 style="color: #faeade">Lote artesanal</h2>
+              </div>
+            </div>
+            <div class="general-title clip-title fourth-title">
+              <div class="inner" style="background: #fed775">
+                <h2 style="color: #2e2d2f">Caixa presente</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="vd-pin-section">
+          <div class="video-box" id="video-box">
+            <video src="videos/IMG_2526.MOV" playsinline muted loop autoplay></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-banner">
+        <div class="cta-banner-inner">
+          <h2>Primeira compra?</h2>
+          <p>Cupom <strong>SAITO10</strong> — 10% off em brownies ou bonbons.</p>
+          <button type="button" class="btn-primary" data-scroll="#catalogo">Ver cardápio</button>
+        </div>
+      </section>
+
+      <section id="depoimentos" class="testimonials-section">
+        <div class="titles">
+          <h1 class="t-first">Quem</h1>
+          <h1 class="t-second">Prova a</h1>
+          <h1 class="t-third">Saito</h1>
+        </div>
+        <div class="pin-box" id="pin-box"></div>
+      </section>
+
+      <section id="faq" class="faq-section">
+        <div class="section-header">
+          <span class="eyebrow">Dúvidas</span>
+          <h2 class="section-title">Perguntas frequentes</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </section>
+
+      <section id="contato" class="footer-section">
+        <video class="footer-video" src="videos/IMG_3140.MOV" autoplay muted playsinline loop></video>
+        <div class="footer-overlay" aria-hidden="true"></div>
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <img src="images/saito-logo.png" alt="SaitoChocolatier" class="footer-logo" width="260" height="72" />
+          </div>
+          <p class="footer-hashtag">#SAITOCHOCOLATIER</p>
+          <div class="social-row">
+            <a class="social-btn" href="#" aria-label="YouTube"><img src="images/yt.svg" alt="" /></a>
+            <a class="social-btn" href="#" aria-label="Instagram"><img src="images/insta.svg" alt="" /></a>
+            <a class="social-btn" href="#" aria-label="TikTok"><img src="images/tiktok.svg" alt="" /></a>
+          </div>
+          <div class="footer-links">
+            <div>
+              <p>Brownies</p>
+              <p>Bonbons</p>
+            </div>
+            <div>
+              <p>Clube Saito</p>
+              <p>Encomendas</p>
+            </div>
+            <div>
+              <p>O atelier</p>
+              <p>Contato</p>
+            </div>
+            <div class="footer-email">
+              <p>Novidades, coffrets e lançamentos da SaitoChocolatier.</p>
+              <form id="newsletter-form">
+                <div class="email-row">
+                  <input type="email" id="newsletter-email" placeholder="Seu e-mail" required />
+                  <button type="submit" aria-label="Enviar">
+                    <img src="images/arrow.svg" alt="" />
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="footer-copy">
+            <p>© 2026 SaitoChocolatier</p>
+            <div><span>Privacidade</span> · <span>Termos</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="cart-overlay"></div>
+    <aside id="cart-drawer" class="cart-drawer">
+      <div class="cart-header">
+        <div class="cart-header-brand">
+          <img src="images/saito-logo.png" alt="" class="cart-brand-logo" width="120" height="34" />
+          <h2>Carrinho</h2>
+        </div>
+        <button type="button" id="cart-close" aria-label="Fechar">×</button>
+      </div>
+      <div id="cart-body" class="cart-body"></div>
+      <div class="cart-footer">
+        <p>Total: <strong id="cart-total">R$ 0,00</strong></p>
+        <a id="cart-whatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+      </div>
+    </aside>
+
+    <div id="order-modal" class="modal">
+      <div id="modal-body" class="modal-content"></div>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/5511999999999?text=Olá!%20Quero%20pedir%20na%20SaitoChocolatier%20(brownies%20ou%20bonbons)"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp"
+    >💬</a>
+
+    <button type="button" id="back-top" class="back-top" aria-label="Topo">↑</button>
+
+    <div id="cookie-banner" class="cookie-banner">
+      <p>Cookies para melhorar sua experiência.</p>
+      <button type="button" id="cookie-accept" class="btn-primary">Ok</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
